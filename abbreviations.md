@@ -493,6 +493,12 @@ SAT - Sat, Saturday 星期六
 SUN - Sun, Sunday 星期日
 ```
 
+```
+RDJ - Robert Downey Jr. 小罗伯特·唐尼，美国演员，因出演钢铁侠而闻名
+RMS - Richard Matthew Stallman 理查德·马修·斯托曼，GNU计划和自由软件基金会的创始人
+DHH - David Heinemeier Hansson 大卫·海涅迈尔·汉森，Ruby on Rails框架和Omarchy Linux发行版的创建者
+```
+
 ## 学术英文缩写
 
 ```markdown
@@ -1925,6 +1931,10 @@ DRA - Dynamic Resource Allocation 动态资源分配
 KEDA - Kubernetes Event-Driven Autoscaler 基于事件驱动的Kubernetes自动扩容
 eBPF - extened Berkeley Packet Filter 扩展的伯克利包过滤器，允许在操作系统内核中运行沙盒程序
 TEE - Trusted Execution Environment 可信执行环境
+DHI - Docker Hardened Images Docker加固镜像
+CIS - Center for Internet Security 互联网安全中心，通用安全加固基线
+FIPS - Federal Information Processing Standards 联邦信息处理标准，美国加密模块合规标准
+STIG - Security Technical Implementation Guide 安全技术实施指南，美国政府国防级配置合规标准，主要针对操作系统和应用程序
 OVS - Open vSwitch 虚拟交换机
 OVN - Open Virtual Network 基于Open vSwitch的软件定义型网络
 JDK - Java Development Kit Java开发工具包
