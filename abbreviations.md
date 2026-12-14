@@ -865,6 +865,7 @@ SDC - Shared Deliver Center 共享交付中心(资源、能力、团队)
 RFD - Request For Discussion 请求讨论
 RFI - Request For Information 请求资讯
 RFP - Request For Proposal 需求建议书，招标书
+REQ - Requirement (Requester) 需求(方)
 RFQ - Request For Quote 报价请求
 RFQQ - Request For Qualification and Quote 资质与报价请求
 PP - Project Planning 项目计划
