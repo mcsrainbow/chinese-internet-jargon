@@ -1494,6 +1494,7 @@ ADFS - Active Directory Federation Services 活动目录联邦服务
 CS - Client-Server 客户端与服务器
 BS - Browser-Server 浏览器与服务器 / Basic Station 基站
 IDE - Integrated Development Environment 集成开发环境(软件开发)
+ADE - Agent Development Environment 代理开发环境
 LSP - Language Server Protocol 语言服务器协议
 VS - Visual Studio (微软IDE)
 IE - Internet Explorer 网页浏览器(微软)
