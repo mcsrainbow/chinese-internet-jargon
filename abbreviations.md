@@ -1726,6 +1726,7 @@ GPQA - Graduate-Level Google-Proof Q&A Benchmark 研究生水平谷歌证明问�
 RAG - Retrieval Augmented Generation 检索增强生成
 SFT - Supervised Fine-Tuning 有监督微调(精调)，在预训练模型的基础上使用带标签的数据进行微调(精调)
 RAFT - Retrieval Augmented Fine-Tuning 检索增强微调(精调)
+TPM - Token Per Minute 每分钟处理的Token数量
 AST - Abstract Syntax Tree 抽象语法树
 LLM - Large Language Model 大型语言模型
 SLM - Small Language Model 小型语言模型
